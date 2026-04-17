@@ -1,16 +1,23 @@
-## Hi there 👋
+```
+ __ __   ___   _       ____          ____  __  ___ ___      __ __   ____  ____   ____   ____ 
+|  |  | /   \ | |     /    |        |    ||  ||   |   |    |  |  | /    ||    \ |    \ |    |
+|  |  ||     || |    |  o  |         |  | |_ || _   _ |    |  |  ||  o  ||  D  )|  D  ) |  | 
+|  _  ||  O  || |___ |     |         |  |   \||  \_/  |    |  _  ||     ||    / |    /  |  | 
+|  |  ||     ||     ||  _  | __      |  |     |   |   |    |  |  ||  _  ||    \ |    \  |  | 
+|  |  ||     ||     ||  |  ||  |     |  |     |   |   |    |  |  ||  |  ||  .  \|  .  \ |  | 
+|__|__| \___/ |_____||__|__||_ |    |____|    |___|___|    |__|__||__|__||__|\_||__|\_||____|
+                              \|                                                             
+```
+I'm a computer science graduate interested in software development cybersecurity and videogames.
 
-<!--
-**Hazza101/Hazza101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Languages </>
+- Python
+- Javascript
+- C++
 
-Here are some ideas to get you started:
+## Hobbies
+- Guitar
+- Maths
+- Videogames
+- Football
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
